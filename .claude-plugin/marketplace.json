@@ -1,0 +1,19 @@
+{
+"name": "product-catalogue-marketplace",
+"description": "Internal plugins for the product catalogue engineering team",
+"owner": {
+"name": "suman",
+"email": "dagarsuman17@gmail.com"
+},
+"plugins": [
+{
+"name": "product-manager-plugin",
+"description": "Natural-language tools for the Product Management API",
+"source": {
+"source": "github",
+"repo": "dagarsuman-17/product-catalogue-marketplace",
+"ref": "master"
+}
+}
+]
+}
